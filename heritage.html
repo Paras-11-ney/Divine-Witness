@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Heritage — Divine Witness</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+  <style>
+   :root {
+  --ink: #0b1f17;            /* deep luxury green (main background) */
+  --charcoal: #102a21;       /* secondary green section */
+  --linen: #f4efe6;          /* warm off-white text */
+  --antique-gold: #c7b37a;   /* richer gold accent */
+  --dust: #9f9a8f;           /* muted text */
+}
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: var(--ink);
+      color: var(--linen);
+      font-family: 'Inter', sans-serif;
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.9;
+    }
+
+    header {
+      padding: 3rem 7rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+
+    header h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.6rem;
+      letter-spacing: 4px;
+      color: var(--antique-gold);
+    }
+
+    nav a {
+      margin-left: 3.5rem;
+      text-decoration: none;
+      color: var(--linen);
+      font-size: 0.7rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      opacity: 0.8;
+    }
+
+    section {
+      padding: 12rem 9rem;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .intro h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 4.8rem;
+      font-weight: 600;
+      margin-bottom: 3rem;
+    }
+
+    .intro p {
+      color: var(--dust);
+      font-size: 1.1rem;
+      max-width: 680px;
+    }
+
+    .chapter {
+      margin-top: 10rem;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6rem;
+    }
+
+    .chapter h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2.8rem;
+      color: var(--antique-gold);
+      margin-bottom: 2rem;
+    }
+
+    .chapter p {
+      color: var(--dust);
+      font-size: 1.05rem;
+    }
+
+    .quote {
+      margin: 12rem auto 0;
+      max-width: 900px;
+      text-align: center;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2.4rem;
+      color: var(--antique-gold);
+    }
+
+    .seal {
+      margin: 10rem auto 0;
+      text-align: center;
+      font-size: 0.75rem;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--dust);
+    }
+
+    footer {
+      padding: 6rem 4rem;
+      text-align: center;
+      font-size: 0.75rem;
+      color: var(--dust);
+      border-top: 1px solid rgba(255,255,255,0.08);
+      margin-top: 12rem;
+    }
+
+    @media (max-width: 900px) {
+      header { padding: 2rem; }
+      section { padding: 7rem 2rem; }
+      .intro h2 { font-size: 3rem; }
+      .chapter { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Divine Witness</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="heritage.html">Heritage</a>
+    <a href="estate.html">Estates</a>
+    <a href="collection.html">Collection</a>
+    <a href="private-access.html">Private Access</a>
+  </nav>
+</header>
+
+<section class="intro">
+  <h2>Heritage Is Not Claimed. It Is Inherited.</h2>
+  <p>
+    Divine Witness was not founded to enter a market. It emerged from one. Since 1896, our family has treated coffee not as a commodity, but as a responsibility — guarded, refined, and passed forward only when it was ready.
+  </p>
+</section>
+
+<section class="chapter">
+  <div>
+    <h3>1896 — The First Estate</h3>
+    <p>
+      In an era before instant convenience, Divine Witness began with a single high-altitude estate. Harvests were judged by aroma alone. Any yield lacking depth was destroyed. This discipline became our doctrine.
+    </p>
+  </div>
+  <div>
+    <h3>Time as an Ingredient</h3>
+    <p>
+      Where others chase efficiency, we invested in patience. Beans were rested, cellared, and revisited until character emerged. Some years produced nothing worthy of release. Those years remain undocumented.
+    </p>
+  </div>
+</section>
+
+<img 
+  src="seal.png" 
+  alt="Divine Witness Family Seal" 
+  style="
+    display:block;
+    margin:10rem auto;
+    opacity:0.12;
+    width:120px;
+  ">
+
+<section class="chapter">
+  <div>
+    <h3>Silence Over Scale</h3>
+    <p>
+      Divine Witness has never advertised publicly. Growth occurred through inheritance, not exposure. Our name passed quietly between collectors, connoisseurs, and houses that valued discretion.
+    </p>
+  </div>
+  <div>
+    <h3>The Modern Era</h3>
+    <p>
+      We exist today not to expand, but to endure. Technology serves preservation, not acceleration. Each release remains limited by principle, not capacity.
+    </p>
+  </div>
+</section>
+
+<div class="quote">
+  “Legacy is built by what we refuse to compromise.”
+</div>
+
+<div class="seal">
+  Divine Witness · Since 1896 · Discretion Above All
+</div>
+
+<footer>
+  © 2025 Divine Witness. Heritage Is Our Currency.
+</footer>
+
+</body>
+</html>

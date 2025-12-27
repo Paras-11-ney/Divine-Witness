@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Private Access — Divine Witness</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+  <style>
+   :root {
+  --ink: #0b1f17;            /* deep luxury green (main background) */
+  --charcoal: #102a21;       /* secondary green section */
+  --linen: #f4efe6;          /* warm off-white text */
+  --antique-gold: #c7b37a;   /* richer gold accent */
+  --dust: #9f9a8f;           /* muted text */
+}
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: var(--ink);
+      color: var(--linen);
+      font-family: 'Inter', sans-serif;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    header {
+      padding: 3rem 7rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+
+    header h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.6rem;
+      letter-spacing: 4px;
+      color: var(--antique-gold);
+    }
+
+    nav a {
+      margin-left: 3.5rem;
+      text-decoration: none;
+      color: var(--linen);
+      font-size: 0.7rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      opacity: 0.75;
+      transition: opacity 0.3s ease;
+    }
+
+    nav a:hover,
+    nav a.active { opacity: 1; }
+
+    section {
+      padding: 12rem 9rem;
+      max-width: 900px;
+      margin: auto;
+      text-align: center;
+      position: relative;
+    }
+
+    .intro h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 4rem;
+      font-weight: 600;
+      margin-bottom: 2rem;
+    }
+
+    .intro p {
+      font-size: 1.05rem;
+      color: var(--dust);
+      max-width: 680px;
+      margin: 0 auto 4rem;
+    }
+
+    .form-container {
+      background: var(--charcoal);
+      padding: 4rem 3rem;
+      border-radius: 12px;
+      box-shadow: 0 0 50px rgba(0,0,0,0.4);
+      transition: opacity 0.8s ease;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    input, textarea {
+      padding: 1rem;
+      background: var(--ink);
+      border: 1px solid rgba(255,255,255,0.1);
+      color: var(--linen);
+      font-size: 0.95rem;
+      border-radius: 6px;
+      outline: none;
+    }
+
+    input::placeholder,
+    textarea::placeholder {
+      color: var(--dust);
+    }
+
+    button {
+      padding: 1.2rem 3rem;
+      border: 1px solid var(--antique-gold);
+      background: transparent;
+      color: var(--antique-gold);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      transition: all 0.3s ease;
+    }
+
+    button:hover {
+      background: var(--antique-gold);
+      color: var(--ink);
+    }
+
+    /* Full-screen overlay for invitation */
+    .overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background: rgba(14,15,17,0.85);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.8s ease;
+      z-index: 1000;
+    }
+
+    .overlay.show {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .invitation {
+      background: var(--linen);
+      color: var(--ink);
+      border-radius: 16px;
+      padding: 4rem 3rem;
+      max-width: 500px;
+      text-align: center;
+      font-family: 'Cormorant Garamond', serif;
+      box-shadow: 0 10px 60px rgba(0,0,0,0.5);
+      transform: scale(0);
+      transition: transform 1s ease;
+      cursor: pointer; /* indicate user can click */
+    }
+
+    .overlay.show .invitation {
+      transform: scale(1);
+    }
+
+    .invitation h3 {
+      font-size: 2rem;
+      color: var(--antique-gold);
+      margin-bottom: 1rem;
+    }
+
+    .invitation p {
+      font-size: 1.05rem;
+      color: var(--charcoal);
+      line-height: 1.8;
+    }
+
+    footer {
+      margin-top: 10rem;
+      padding: 6rem 4rem;
+      text-align: center;
+      font-size: 0.75rem;
+      color: var(--dust);
+      border-top: 1px solid rgba(255,255,255,0.08);
+    }
+
+    @media (max-width: 900px) {
+      header { padding: 2rem; }
+      nav { display: none; }
+      section { padding: 7rem 2rem; }
+      .intro h2 { font-size: 3rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Divine Witness</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="heritage.html">Heritage</a>
+    <a href="estate.html">Estates</a>
+    <a href="collection.html">Collection</a>
+    <a href="private-access.html" class="active">Private Access</a>
+  </nav>
+</header>
+
+<section class="intro">
+  <h2>Private Access Is By Invitation Only</h2>
+  <p>
+    Divine Witness maintains discretion above all. Access to our limited releases is reserved for those who understand patience, rarity, and refinement.
+  </p>
+
+  <div class="form-container" id="form-container">
+    <form id="access-form">
+      <input type="text" id="name" placeholder="Full Name" required>
+      <input type="email" placeholder="Email Address" required>
+      <textarea rows="4" placeholder="Optional Message"></textarea>
+      <button type="submit">Request Access</button>
+    </form>
+  </div>
+
+  <!-- Fullscreen overlay invitation -->
+  <div class="overlay" id="overlay">
+    <div class="invitation" id="invitation-card">
+      <h3 id="user-name"></h3>
+      <p>
+        Your request for private access has been received.<br>
+        We will contact you with details of your exclusive invitation.<br>
+        Welcome to the inner circle of Divine Witness.
+      </p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2025 Divine Witness. Private Access Granted Selectively.
+</footer>
+
+<script>
+  const form = document.getElementById('access-form');
+  const formContainer = document.getElementById('form-container');
+  const overlay = document.getElementById('overlay');
+  const userName = document.getElementById('user-name');
+  const invitationCard = document.getElementById('invitation-card');
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const name = document.getElementById('name').value;
+    userName.textContent = `Dear ${name},`;
+
+    // Fade out form
+    formContainer.style.opacity = '0';
+    setTimeout(() => {
+      formContainer.style.display = 'none';
+      overlay.classList.add('show'); // Show full-screen invitation
+    }, 800);
+  });
+
+  // Dismiss overlay on click anywhere
+  overlay.addEventListener('click', () => {
+    overlay.classList.remove('show');
+    formContainer.style.display = 'block';
+    formContainer.style.opacity = '1';
+    document.getElementById('access-form').reset();
+  });
+
+  // Prevent overlay click from closing when clicking on card itself
+  invitationCard.addEventListener('click', (e) => {
+    e.stopPropagation();
+  });
+</script>
+
+</body>
+</html>

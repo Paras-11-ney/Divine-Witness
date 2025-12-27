@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Divine Witness </title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+  <style>
+   :root {
+  --ink: #0b1f17;            /* deep luxury green (main background) */
+  --charcoal: #102a21;       /* secondary green section */
+  --linen: #f4efe6;          /* warm off-white text */
+  --antique-gold: #c7b37a;   /* richer gold accent */
+  --dust: #9f9a8f;           /* muted text */
+}
+
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: var(--ink);
+      color: var(--linen);
+      font-family: 'Inter', sans-serif;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    header {
+    
+      position: fixed;
+      top: 0; width: 100%;
+      padding: 2.5rem 7rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: linear-gradient(to bottom, rgba(14,15,17,0.9), rgba(14,15,17,0));
+      z-index: 100;
+    }
+
+    header h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.7rem;
+      letter-spacing: 4px;
+      color: var(--antique-gold);
+    }
+
+    nav a {
+      margin-left: 3.5rem;
+      text-decoration: none;
+      color: var(--linen);
+      font-weight: 300;
+      font-size: 0.75rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      opacity: 0.85;
+    }
+
+    section {
+      padding: 14rem 9rem;
+    }
+
+    .hero {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+     background:
+  linear-gradient(to bottom, rgba(11,31,23,0.9), rgba(11,31,23,0)),
+  url('https://images.unsplash.com/photo-1509042239860-f550ce710b93');
+      background-size: cover;
+      background-position: center;
+    }
+
+    .hero-content {
+      max-width: 760px;
+    }
+
+    .hero h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 5.2rem;
+      font-weight: 600;
+      line-height: 1.05;
+      margin-bottom: 2.5rem;
+    }
+
+    .hero p {
+      font-size: 1.05rem;
+      color: var(--dust);
+      max-width: 520px;
+      margin-bottom: 4rem;
+    }
+.cta {
+  padding: 1.1rem 4rem;
+  border: 1px solid var(--antique-gold);
+  background: transparent;
+  color: var(--antique-gold);
+  font-size: 0.7rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  cursor: pointer;
+  text-decoration: none; /* removes the underline */
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+
+.cta:hover {
+  background: var(--antique-gold);
+  color: #0b1f17;
+}
+
+
+    .heritage {
+      background: var(--charcoal);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 7rem;
+      align-items: center;
+    }
+
+    .heritage h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 3.2rem;
+      margin-bottom: 2rem;
+    }
+
+    .heritage p {
+      color: var(--dust);
+      font-size: 1.05rem;
+      line-height: 2;
+    }
+
+    .heritage blockquote {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2rem;
+      color: var(--antique-gold);
+      border-left: 2px solid var(--antique-gold);
+      padding-left: 3rem;
+    }
+
+    .collection h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 3.5rem;
+      text-align: center;
+      margin-bottom: 8rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6rem;
+    }
+
+    .item {
+      padding: 5rem 3rem;
+      border-top: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .item h4 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.8rem;
+      color: var(--antique-gold);
+      margin-bottom: 1rem;
+    }
+
+    .item p {
+      font-size: 0.95rem;
+      color: var(--dust);
+      max-width: 300px;
+    }
+
+    footer {
+      padding: 7rem 4rem;
+      text-align: center;
+      font-size: 0.75rem;
+      color: var(--dust);
+      background: var(--ink);
+    }
+
+    @media (max-width: 900px) {
+      header { padding: 2rem; }
+      section { padding: 8rem 2rem; }
+      .hero h2 { font-size: 3.2rem; }
+      .heritage { grid-template-columns: 1fr; }
+      .grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Divine Witness</h1>
+  <nav>
+    <a href="heritage.html">Heritage</a>
+    <a href="estate.html">Estates</a>
+    <a href="collection.html">Collection</a>
+    <a href="private.html">Private Access</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h2>God's Own Testimony</h2>
+    <p>
+      Since 1896, Divine Witness has cultivated coffee as a legacy — aged, guarded, and released without compromise.
+    </p>
+  <a href="private-access.html" class="cta">REQUEST PRIVATE ACCESS</a>
+  </div>
+</section>
+
+<section class="heritage">
+  <div>
+    <h3>A House Built on Patience</h3>
+    <p>
+      Our estates exist beyond markets and movements. Each harvest is measured not by yield, but by worthiness. We produce less — deliberately.
+    </p>
+  </div>
+  <blockquote>
+    “True luxury endures quietly.”
+  </blockquote>
+</section>
+
+<section class="collection">
+  <h3>Divine Witness Collection</h3>
+  <div class="grid">
+    <div class="item">
+      <h4>Estate No. I</h4>
+      <p>Reserved for private members. Released once per decade.</p>
+    </div>
+    <div class="item">
+      <h4>Heritage Reserve</h4>
+      <p>Cellar-aged beans with profound depth and restraint.</p>
+    </div>
+    <div class="item">
+      <h4>Founder's Selection</h4>
+      <p>Unavailable for public acquisition.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2025 Divine Witness. Discretion Above All.
+</footer>
+
+</body>
+</html>
